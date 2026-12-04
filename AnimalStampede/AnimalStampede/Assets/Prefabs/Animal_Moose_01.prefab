@@ -379,6 +379,9 @@ GameObject:
   - component: {fileID: 5201081841612350320}
   - component: {fileID: 5623856420793170932}
   - component: {fileID: 7062851227368301718}
+  - component: {fileID: 7318811960036272546}
+  - component: {fileID: 1602069288503060912}
+  - component: {fileID: 6065874611580677091}
   m_Layer: 0
   m_Name: Animal_Moose_01
   m_TagString: Untagged
@@ -445,7 +448,52 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ac9f62863ad25c7459e6c5d7568b216d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveForward
-  speed: 10
+  speed: 5
+--- !u!65 &7318811960036272546
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1812366172412171335}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.14391717, y: 0.47196507, z: 0.365624}
+  m_Center: {x: 0.008933241, y: 0.22008742, z: 0.026172725}
+--- !u!114 &1602069288503060912
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1812366172412171335}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecafe28cdf638e846b62decfc09bb068, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DestroyOutOfBounds
+--- !u!114 &6065874611580677091
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1812366172412171335}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9e382c63f219eb4cbbf7ad3477c1212, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DetectCollisions
 --- !u!1 &2188177883795142427
 GameObject:
   m_ObjectHideFlags: 0
